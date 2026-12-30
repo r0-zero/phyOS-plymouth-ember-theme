@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=phyOS Ember
+Description=Dark metal phyOS logo heating to a glow while embers rise around it
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/ember
+ScriptFile=/usr/share/plymouth/themes/ember/ember.script
